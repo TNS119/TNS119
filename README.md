@@ -86,9 +86,9 @@ Interested in AI engineering, agentic systems, backend architecture, and Forward
 
 ### Tools & Platforms
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,vercel](https://skillicons.dev/icons?i=git,github,vscode,docker,vercel)" alt="Git, GitHub, VS Code, Docker, Vercel" />
-\</p>
+<p align="left">
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel" alt="Git, GitHub, VS Code, Docker, Vercel" />
+</p>
 
 - Render
 - Cloudinary
