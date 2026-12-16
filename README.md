@@ -41,34 +41,35 @@ Interested in AI engineering, agentic systems, backend architecture, and Forward
 
 ## 🛠️ Technical Skills
 
+
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,javascript,typescript,html,css](https://skillicons.dev/icons?i=python,javascript,typescript,html,css)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css" alt="Programming Languages" />
+</p>
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,vite](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="Frontend Technologies" />
+</p>
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi](https://skillicons.dev/icons?i=nodejs,express,fastapi)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend Technologies" />
+</p>
 
 ### Databases & Vector Search
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite](https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite" alt="Database Technologies" />
+</p>
 
 - Qdrant
 - ChromaDB
 - Supabase pgvector
-- Vector embeddings and semantic search
+- Vector Embeddings and Semantic Search
 
 ### AI & Generative AI
 
@@ -85,7 +86,9 @@ Interested in AI engineering, agentic systems, backend architecture, and Forward
 
 ### Tools & Platforms
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,vercel](https://skillicons.dev/icons?i=git,github,vscode,docker,vercel)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,vercel](https://skillicons.dev/icons?i=git,github,vscode,docker,vercel)" alt="Git, GitHub, VS Code, Docker, Vercel" />
+\</p>
 
 - Render
 - Cloudinary
